@@ -79,6 +79,26 @@
         "category": "Filosofía",
         "subCategory": "Filosofía política"
       }
+    },
+    {
+      "en": {
+        "quote": "Look again at that dot. That's here. That's home. That's us. On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was, lived out their lives.",
+        "author": "Carl Sagan",
+        "title": "Pale Blue Dot: A Vision of the Human Future in Space",
+        "published": "1994",
+        "trivia": "Inspired by the famous photograph captured by Voyager 1 on February 14, 1990, showing Earth as a fragile speck suspended in a sunbeam from 6 billion kilometers away.",
+        "category": "Science",
+        "subCategory": "Astronomy & Philosophy"
+      },
+      "es": {
+        "quote": "Mira de nuevo ese punto. Eso es aquí. Eso es nuestro hogar. Eso somos nosotros. En él, todos los que amas, todos los que conoces, todos de los que alguna vez has oído hablar, cada ser humano que ha existido, vivió su vida.",
+        "author": "Carl Sagan",
+        "title": "Un punto azul pálido: Una visión del futuro humano en el espacio",
+        "published": "1994",
+        "trivia": "Inspirado en la célebre fotografía tomada por la sonda Voyager 1 el 14 de febrero de 1990, que muestra a la Tierra como una mota diminuta suspendida en un rayo de sol a 6.000 millones de kilómetros.",
+        "category": "Ciencia",
+        "subCategory": "Astronomía y Filosofía"
+      }
     }
   ],
   "presets": {}
