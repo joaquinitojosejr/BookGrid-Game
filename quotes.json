@@ -99,6 +99,26 @@
         "category": "Ciencia",
         "subCategory": "Astronomía y Filosofía"
       }
+    },
+    {
+      "en": {
+        "quote": "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.",
+        "author": "Albert Camus",
+        "title": "The Myth of Sisyphus",
+        "published": "1942",
+        "trivia": "Camus concludes his foundational essay on absurdism by repurposing the Greek myth of Sisyphus, arguing that conscious defiance and embracing one's unending struggle brings genuine fulfillment.",
+        "category": "Philosophy",
+        "subCategory": "Absurdism"
+      },
+      "es": {
+        "quote": "El esfuerzo mismo para llegar a las cimas basta para llenar un corazón de hombre. Hay que imaginarse a Sísifo dichoso.",
+        "author": "Albert Camus",
+        "title": "El mito de Sísifo",
+        "published": "1942",
+        "trivia": "Camus concluye su ensayo fundamental sobre el absurdo resignificando el mito griego de Sísifo, argumentando que el desafío consciente y la aceptación de la propia lucha proporcionan una plenitud genuina.",
+        "category": "Filosofía",
+        "subCategory": "Absurdismo"
+      }
     }
   ],
   "presets": {}
